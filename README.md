@@ -22,8 +22,8 @@
 </p>
 
 > [!NOTE]
-> **This is an ongoing research project, not a finished system.** This page gives an overview of the idea
-> and what I'm building. It does not report results. Everything shown here is in simulation.
+> **This is an ongoing project, not a finished system.** This page gives an overview of the idea
+> and what I'm building. It does not report results.
 
 ---
 
@@ -73,8 +73,7 @@ sources of information:
 | 🧍 **Simulated people** | A physics model (MuJoCo) of a hand holding an object. The squeeze scales with the load, and gravity turns the object about the grip toward its centre of mass. Simulated people hold steady, lose their grip slowly, re-grip in time, or tilt their wrist on purpose. |
 | 🧱 **Many objects** | Object families built from primitive shapes (bars, boards, sticks, cylinders, cones, mallets, hatchets, pans, T- and L-shapes) with exact mass properties, plus held-out families (hammer, spatula, torch) to check generalization. |
 | 🔁 **Counterfactual evaluation** | From each "person alone" recording, the outcome of the robot helping at *any* moment can be computed. A decision policy can then be scored over its whole range of behaviour, from cautious to eager, without re-running the simulation. |
-| 🧠 **Learning the decision** | A small sequence model reads the geometry and the recent in-hand motion and estimates whether help will be needed and whether waiting is still worth it. It is compared with simple trigger rules (tilt thresholds, timeouts) of the kind used in the literature. |
-| 🤖 **Toward a real robot** | A protocol to take the decision module to a lab robot with tracked objects, so the same logic can be tested with real people. |
+| 🧠 **Learning the decision** | A small sequence model reads the geometry and the recent in-hand motion and estimates whether help will be needed and whether waiting is still worth it. 
 
 <p align="center">
   <a href="media/gallery.mp4"><img src="media/gallery.gif" width="900" alt="A grid of twelve simulated scenes: a hand holds a different object in each (bar, board, stick, cylinder, cone, mallet, hatchet, pan, T-shape, L-shape, hammer, spatula)."></a>
@@ -86,8 +85,7 @@ sources of information:
 
 - The robot is abstracted to a floating gripper that follows a planned path. The project studies the
   *decision* (whether and when to help), not arm control or grasp planning.
-- The people are a simulated population. Real people will behave differently, which is why real-robot
-  trials are part of the plan.
+
 
 ## Where it stands
 
@@ -107,5 +105,5 @@ project's simulator.
 
 ## About
 
-<!-- TODO: your name, role / lab, and links -->
+https://taarlab.com/
 Questions or ideas? Feel free to reach out.
