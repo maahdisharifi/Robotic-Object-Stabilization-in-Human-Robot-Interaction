@@ -78,10 +78,10 @@ Waiting gathers evidence, but every moment of waiting makes the help arrive late
   weight with the person instead of twisting against them.
 
 <p align="center">
-  <a href="media/w_standdown.mp4"><img src="media/w_standdown.gif" width="860" alt="Two simulations of the same person whose mallet slips and who then re-grips. Left: the conventional robot grabs the mallet anyway. Right: our robot approaches without touching, sees the person recover, and backs off."></a>
+  <a href="media/w_standdown.mp4"><img src="media/w_standdown.gif" width="640" alt="A person's torch starts to tip in their hand. The robot leaves its standby position and moves close to the torch without touching it. The person re-grips and levels the torch, and the robot moves back to its standby."></a>
   <br>
-  <sub>Knowing when <i>not</i> to help. This person recovers on their own. <b>Left:</b> a conventional robot grabs the
-  mallet anyway. <b>Right:</b> our robot gets ready, sees the recovery in the motion, and backs off without touching it.</sub>
+  <sub>Knowing when <i>not</i> to help. The torch starts to tip, and the robot moves close without touching it.
+  The person re-grips on their own, the robot sees the recovery in the motion, and it moves back to its standby.</sub>
 </p>
 
 ## What I built
