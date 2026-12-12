@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    </marker>
+    <linearGradient id="evid" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#e5e7eb"/>
+      <stop offset="0.25" stop-color="#bbf7d0"/>
+      <stop offset="0.5" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="499" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+
+  <!-- ===== top row: what the robot does ===== -->
+  <text x="24" y="34" font-size="13" font-weight="700" fill="#6b7280" letter-spacing="1.2">HOW OUR ROBOT HELPS</text>
+
+  <!-- 1 watch -->
+  <rect x="24" y="50" width="174" height="166" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <rect x="24" y="50" width="174" height="6" rx="3" fill="#2563eb"/>
+  <text x="38" y="82" font-size="17" font-weight="700" fill="#1e3a8a">1 · Watch</text>
+  <text x="38" y="108" font-size="13" fill="#1f2937">tracked object and hand</text>
+  <text x="38" y="127" font-size="13" fill="#1f2937">visible shape: grip and</text>
+  <text x="38" y="146" font-size="13" fill="#1f2937">centre-of-mass lever</text>
+  <text x="38" y="165" font-size="13" fill="#1f2937">re-decides every 0.25 s</text>
+  <text x="38" y="190" font-size="11.5" fill="#6b7280">never sees the person's</text>
+  <text x="38" y="205" font-size="11.5" fill="#6b7280">strength, intent or fate</text>
+
+  <line x1="200" y1="133" x2="215" y2="133" stroke="#9ca3af" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 2 get ready -->
+  <rect x="219" y="50" width="174" height="166" rx="12" fill="#f5f3ff" stroke="#ddd6fe"/>
+  <rect x="219" y="50" width="174" height="6" rx="3" fill="#7c3aed"/>
+  <text x="233" y="82" font-size="17" font-weight="700" fill="#4c1d95">2 · Get ready</text>
+  <text x="233" y="108" font-size="13" fill="#1f2937">at the first visible slip,</text>
+  <text x="233" y="127" font-size="13" fill="#1f2937">move close to the grasp</text>
+  <text x="233" y="146" font-size="13" font-weight="700" fill="#1f2937">without touching</text>
+  <text x="233" y="190" font-size="11.5" fill="#6b7280">removes most of the travel</text>
+  <text x="233" y="205" font-size="11.5" fill="#6b7280">time from the decision</text>
+
+  <line x1="395" y1="133" x2="410" y2="133" stroke="#9ca3af" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 3 decide when -->
+  <rect x="414" y="50" width="174" height="166" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <rect x="414" y="50" width="174" height="6" rx="3" fill="#d97706"/>
+  <text x="428" y="82" font-size="17" font-weight="700" fill="#78350f">3 · Decide when</text>
+  <rect x="428" y="94" width="62" height="26" rx="13" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="459" y="112" font-size="12.5" font-weight="700" fill="#374151" text-anchor="middle">WAIT</text>
+  <text x="499" y="112" font-size="12" fill="#6b7280">or</text>
+  <rect x="516" y="94" width="62" height="26" rx="13" fill="#d97706"/>
+  <text x="547" y="112" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">HELP</text>
+  <text x="428" y="144" font-size="13" fill="#1f2937">learned <tspan font-weight="700">value of waiting</tspan>:</text>
+  <text x="428" y="163" font-size="13" fill="#1f2937">is help needed, and is</text>
+  <text x="428" y="182" font-size="13" fill="#1f2937">waiting still worth it?</text>
+  <text x="428" y="205" font-size="11.5" fill="#6b7280">neural net, motion + shape</text>
+
+  <line x1="590" y1="133" x2="605" y2="133" stroke="#9ca3af" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 4 choose where -->
+  <rect x="609" y="50" width="174" height="166" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <rect x="609" y="50" width="174" height="6" rx="3" fill="#0d9488"/>
+  <text x="623" y="82" font-size="17" font-weight="700" fill="#134e4a">4 · Choose where</text>
+  <text x="623" y="108" font-size="13" fill="#1f2937">grasp <tspan font-weight="700">just beyond</tspan> the</text>
+  <text x="623" y="127" font-size="13" fill="#1f2937">visible centre of mass,</text>
+  <text x="623" y="146" font-size="13" fill="#1f2937">fastest one to reach</text>
+  <text x="623" y="190" font-size="11.5" fill="#6b7280">shares the load without</text>
+  <text x="623" y="205" font-size="11.5" fill="#6b7280">pushing the person's hand</text>
+
+  <line x1="785" y1="133" x2="800" y2="133" stroke="#9ca3af" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 5 act -->
+  <rect x="804" y="50" width="174" height="166" rx="12" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <rect x="804" y="50" width="174" height="6" rx="3" fill="#16a34a"/>
+  <text x="818" y="82" font-size="17" font-weight="700" fill="#14532d">5 · Act</text>
+  <text x="818" y="108" font-size="13" fill="#1f2937">take hold, bring the</text>
+  <text x="818" y="127" font-size="13" fill="#1f2937">object back level and</text>
+  <text x="818" y="146" font-size="13" fill="#1f2937">hold it with the person</text>
+  <text x="818" y="190" font-size="11.5" fill="#6b7280">or back off, untouched,</text>
+  <text x="818" y="205" font-size="11.5" fill="#6b7280">if the person recovers</text>
+
+  <!-- ===== bottom: why getting ready matters ===== -->
+  <line x1="24" y1="240" x2="976" y2="240" stroke="#f3f4f6" stroke-width="2"/>
+  <text x="24" y="270" font-size="13" font-weight="700" fill="#6b7280" letter-spacing="1.2">WHY GETTING READY MATTERS</text>
+
+  <!-- axis: 0..4 s after the first visible slip, x = 260 + 175 * s -->
+  <text x="24" y="304" font-size="13" font-weight="600" fill="#1f2937">How well the robot can tell</text>
+  <text x="24" y="321" font-size="13" font-weight="600" fill="#1f2937">who will need help (AUC)</text>
+  <rect x="260" y="298" width="700" height="18" rx="9" fill="url(#evid)"/>
+  <circle cx="260" cy="307" r="5" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="435" cy="307" r="5" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <circle cx="610" cy="307" r="5" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+  <text x="260" y="291" font-size="12.5" font-weight="700" fill="#6b7280" text-anchor="middle">0.57</text>
+  <text x="260" y="334" font-size="11.5" fill="#6b7280">at the slip: near chance</text>
+  <text x="435" y="334" font-size="11.5" fill="#15803d" text-anchor="middle">after 1 s</text>
+  <text x="610" y="334" font-size="11.5" fill="#15803d" text-anchor="middle">after 2 s</text>
+  <text x="435" y="291" font-size="12.5" font-weight="700" fill="#15803d" text-anchor="middle">0.80</text>
+  <text x="610" y="291" font-size="12.5" font-weight="700" fill="#15803d" text-anchor="middle">0.92</text>
+
+  <text x="24" y="358" font-size="13" font-weight="600" fill="#1f2937">Decision to contact,</text>
+  <text x="24" y="375" font-size="13" fill="#4b5563">robot waiting at standby</text>
+  <rect x="260" y="352" width="394" height="22" rx="6" fill="#93c5fd"/>
+  <rect x="654" y="352" width="218" height="22" rx="6" fill="#dbeafe"/>
+  <text x="270" y="368" font-size="12.5" font-weight="700" fill="#1e3a8a">2.25–3.5 s (median, three slower robot speeds)</text>
+
+  <text x="24" y="408" font-size="13" font-weight="600" fill="#1f2937">Decision to contact,</text>
+  <text x="24" y="425" font-size="13" fill="#4b5563">robot that got ready</text>
+  <rect x="260" y="402" width="219" height="22" rx="6" fill="#c4b5fd"/>
+  <rect x="479" y="402" width="44" height="22" rx="6" fill="#ede9fe"/>
+  <text x="533" y="418" font-size="12.5" font-weight="700" fill="#4c1d95">1.25–1.5 s (same robots, once ready)</text>
+
+  <line x1="260" y1="440" x2="960" y2="440" stroke="#d1d5db" stroke-width="1.5"/>
+  <g font-size="11.5" fill="#6b7280" text-anchor="middle">
+    <line x1="260" y1="436" x2="260" y2="444" stroke="#d1d5db"/><text x="260" y="458">0 s</text>
+    <line x1="435" y1="436" x2="435" y2="444" stroke="#d1d5db"/><text x="435" y="458">1 s</text>
+    <line x1="610" y1="436" x2="610" y2="444" stroke="#d1d5db"/><text x="610" y="458">2 s</text>
+    <line x1="785" y1="436" x2="785" y2="444" stroke="#d1d5db"/><text x="785" y="458">3 s</text>
+    <line x1="960" y1="436" x2="960" y2="444" stroke="#d1d5db"/><text x="960" y="458">4 s</text>
+  </g>
+  <text x="610" y="474" font-size="11.5" fill="#6b7280" text-anchor="middle">time after the first visible slip</text>
+  <text x="24" y="490" font-size="12.5" fill="#4b5563" font-style="italic">The evidence arrives 1–2 s after the slip. Only a robot that is already close can afford to wait for it.</text>
+</svg>
